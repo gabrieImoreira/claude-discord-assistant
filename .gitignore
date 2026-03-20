@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+discord-bot/.env
+discord-bot/state/
+.playwright-mcp/
+.DS_Store

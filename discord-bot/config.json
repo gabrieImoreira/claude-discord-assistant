@@ -1,0 +1,22 @@
+{
+  "server": "My Server",
+  "server_id": "YOUR_SERVER_ID",
+  "priority_channels": {
+    "high": [
+      { "name": "general", "id": "CHANNEL_ID_1" },
+      { "name": "team-updates", "id": "CHANNEL_ID_2" }
+    ],
+    "medium": [
+      { "name": "random", "id": "CHANNEL_ID_3" }
+    ]
+  },
+  "important_threads": [],
+  "mapfre_dm_groups": [],
+  "frequent_contacts": [
+    "John Doe",
+    "Jane Smith"
+  ],
+  "messages_to_read": 20,
+  "base_url": "https://discord.com/channels/YOUR_SERVER_ID/",
+  "notes": "Navigate by URL: base_url + channel_id. To get channel IDs: right-click channel > Copy Channel Link > last number in URL."
+}
